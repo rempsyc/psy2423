@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "calendrier.html",
+    "href": "calendrier.html",
+    "title": "Calendrier",
+    "section": "",
+    "text": "Calendrier provisoire des 15 séances. Les dates de remise et les modalités d’évaluation seront précisées dans le plan de cours."
+  },
+  {
+    "objectID": "calendrier.html#du-fichier-au-rapport",
+    "href": "calendrier.html#du-fichier-au-rapport",
+    "title": "Calendrier",
+    "section": "Du fichier au rapport",
+    "text": "Du fichier au rapport\n\n\n\n\n\n\n\n\nSéance\nDate\nLaboratoire\n\n\n\n\n1\n12 janvier\nReproduire un résultat avec RStudio et Quarto\n\n\n2\n19 janvier\nRéviser une conclusion sur GitHub et reconstruire le site\n\n\n3\n26 janvier\nCoder des réponses et pseudonymiser une banque fictive"
+  },
+  {
+    "objectID": "calendrier.html#associations-et-comparaisons",
+    "href": "calendrier.html#associations-et-comparaisons",
+    "title": "Calendrier",
+    "section": "Associations et comparaisons",
+    "text": "Associations et comparaisons\n\n\n\n\n\n\n\n\nSéance\nDate\nLaboratoire\n\n\n\n\n4\n2 février\nChoisir une corrélation et interpréter son intervalle\n\n\n5\n9 février\nFaire une prédiction par régression simple\n\n\n6\n16 février\nComparer deux pentes avant et après ajustement\n\n\n7\n23 février\nComparer trois moyennes par ANOVA\n\n\n\n\nSemaine de lecture du 1ᵉʳ au 5 mars · Aucun cours le 2 mars."
+  },
+  {
+    "objectID": "calendrier.html#interactions-et-mesures-répétées",
+    "href": "calendrier.html#interactions-et-mesures-répétées",
+    "title": "Calendrier",
+    "section": "Interactions et mesures répétées",
+    "text": "Interactions et mesures répétées\n\n\n\nSéance\nDate\nLaboratoire\n\n\n\n\n8\n9 mars\nChoisir un contraste et interpréter une comparaison\n\n\n9\n16 mars\nExpliquer une interaction dans une ANOVA factorielle\n\n\n10\n23 mars\nSuivre les mêmes personnes dans le temps\n\n\n11\n30 mars\nComparer les changements de deux groupes"
+  },
+  {
+    "objectID": "calendrier.html#interprétation-et-synthèse",
+    "href": "calendrier.html#interprétation-et-synthèse",
+    "title": "Calendrier",
+    "section": "Interprétation et synthèse",
+    "text": "Interprétation et synthèse\n\n\n\n\n\n\n\n\nSéance\nDate\nLaboratoire\n\n\n\n\n12\n6 avril\nReconnaitre les variables nichées et la dépendance des observations\n\n\n13\n13 avril\nComparer plusieurs résultats à la fois avec la MANOVA\n\n\n14\n20 avril\nInterpréter les dimensions d’un questionnaire par analyse factorielle\n\n\n15\n27 avril\nJustifier ses choix dans une étude de cas"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Techniques avancées d’analyses quantitatives de données",
+    "section": "",
+    "text": "Université du Québec à Rimouski · Hiver 2027"
+  },
+  {
+    "objectID": "index.html#première-séance",
+    "href": "index.html#première-séance",
+    "title": "Techniques avancées d’analyses quantitatives de données",
+    "section": "Première séance",
+    "text": "Première séance\nReproduire un résultat avec RStudio et Quarto\nMardi 12 janvier 2027, de 13 h 15 à 16 h 05\nCampus de Rimouski · Local J410\nVoir le calendrier"
+  },
+  {
+    "objectID": "index.html#au-laboratoire",
+    "href": "index.html#au-laboratoire",
+    "title": "Techniques avancées d’analyses quantitatives de données",
+    "section": "Au laboratoire",
+    "text": "Au laboratoire\nLes personnes qui dorment davantage déclarent-elles moins de stress ? À partir de données fictives, vous apprendrez à choisir une analyse, à vérifier ses conditions et à expliquer ce que les résultats permettent de conclure.\nVous réunirez trois rapports interactifs dans un site Quarto. Vous apprendrez aussi à protéger les données, à vérifier le code proposé par une IA et à réviser le travail de vos pairs sur GitHub. La publication de vos rapports sur le Web sera facultative."
+  },
+  {
+    "objectID": "index.html#pour-le-12-janvier",
+    "href": "index.html#pour-le-12-janvier",
+    "title": "Techniques avancées d’analyses quantitatives de données",
+    "section": "Pour le 12 janvier",
+    "text": "Pour le 12 janvier\nApportez votre portable chargé et son chargeur. Prévoyez l’accès à votre courriel de l’UQAR et gardez une preuve d’inscription à portée de main pour la demande GitHub Education. Nous vérifierons ensemble les installations en classe.\n\nPlan de cours · En préparation"
+  }
+]
