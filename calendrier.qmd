@@ -2,7 +2,7 @@
 title: "Calendrier"
 ---
 
-Les dates de l’hiver 2027 sont provisoires. Les séances ont lieu le mardi à 13 h 15. Les chapitres renvoient au manuel d’Andy Field, *Discovering Statistics Using R and RStudio*.
+Les séances ont lieu le mardi de 13 h 15 à 16 h 05, du 12 janvier au 27 avril 2027, au local J410 à Rimouski. Les chapitres renvoient au manuel d’Andy Field, *Discovering Statistics Using R and RStudio*.
 
 | Date | Cours ou examen | Lecture associée au thème du cours | État |
 |---|---|---|---|
@@ -25,21 +25,29 @@ Les dates de l’hiver 2027 sont provisoires. Les séances ont lieu le mardi à 
 
 ## Quiz : quelle matière préparer? {#quiz}
 
-Un quiz d’essai sans note est prévu le 19 janvier. Chaque quiz noté porte sur la séance précédente. Il n’y a pas de quiz le 9 mars, au retour de la semaine de lecture.
+Le 12 janvier, un **essai Wooclap sans note** vous permettra de tester la connexion et le format des questions. Les 12 quiz notés auront lieu en début de séance du 19 janvier au 13 avril. Chacun portera sur le cours précédent, y compris le 9 mars au retour de la semaine de lecture.
 
 | Quiz | Passation | Matière évaluée au quiz |
 |---|---|---|
-| Quiz 1 | 26 janvier | **Cours 2 — GitHub et révision par les pairs** |
-| Quiz 2 | 2 février | **Cours 3 — Codage et confidentialité** |
-| Quiz 3 | 9 février | **Cours 4 — Corrélations et incertitude** |
-| Quiz 4 | 16 février | **Cours 5 — Régression simple** |
-| Quiz 5 | 23 février | **Cours 6 — Régression multiple** |
-| Quiz 6 | 16 mars | **Cours 8 — Contrastes et comparaisons** |
-| Quiz 7 | 23 mars | **Cours 9 — ANOVA factorielle** |
-| Quiz 8 | 30 mars | **Cours 10 — Mesures répétées** |
-| Quiz 9 | 6 avril | **Cours 11 — Devis mixtes** |
-| Quiz 10 | 13 avril | **Cours 12 — Variables nichées** |
+| Quiz 1 | 19 janvier | **Cours 1 — Reproductibilité et Quarto** |
+| Quiz 2 | 26 janvier | **Cours 2 — GitHub et révision par les pairs** |
+| Quiz 3 | 2 février | **Cours 3 — Codage et confidentialité** |
+| Quiz 4 | 9 février | **Cours 4 — Corrélations et incertitude** |
+| Quiz 5 | 16 février | **Cours 5 — Régression simple** |
+| Quiz 6 | 23 février | **Cours 6 — Régression multiple** |
+| Quiz 7 | 9 mars | **Cours 7 — ANOVA à un facteur** |
+| Quiz 8 | 16 mars | **Cours 8 — Contrastes et comparaisons** |
+| Quiz 9 | 23 mars | **Cours 9 — ANOVA factorielle** |
+| Quiz 10 | 30 mars | **Cours 10 — Mesures répétées** |
+| Quiz 11 | 6 avril | **Cours 11 — Devis mixtes** |
+| Quiz 12 | 13 avril | **Cours 12 — Variables nichées** |
 
-Selon la pondération proposée, les dix quiz comptent pour 20 % de la note finale (2 % chacun). Chaque quiz dure 15 minutes et comprend deux questions à choix multiples et une courte justification.
+**Calcul de la note.** Les 10 meilleurs résultats sur 12 comptent pour 20 % de la note finale (2 % chacun). Chaque quiz dure 15 minutes et comprend deux questions à choix multiples et une courte justification.
 
-Les quiz se font individuellement sur papier. Le manuel imprimé ou les extraits fournis sont permis. L’utilisation de l’IA est interdite.
+**Pendant les quiz**, répondez individuellement sur Wooclap. L’IA, le manuel, les extraits, les notes et les échanges sont interdits. Utilisez votre appareil uniquement pour répondre aux questions.
+
+Le 20 avril est réservé au laboratoire et à la préparation de l’étude de cas, sans quiz noté.
+
+## Étude de cas finale {#cas-final}
+
+Le 27 avril, vous répondrez individuellement sur papier pendant 90 minutes. **Le manuel imprimé de Field ou les extraits fournis sont permis uniquement pour cette épreuve.** L’IA et les appareils électroniques sont interdits, sous réserve des accommodements approuvés.

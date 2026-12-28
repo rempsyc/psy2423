@@ -18,7 +18,7 @@ Campus de Rimouski · Local J410
 
 Le [calendrier](calendrier.qmd) présente les lectures et la [matière à préparer pour les quiz](calendrier.qmd#quiz). Le menu « Séances » mène à la ligne de chaque cours dans le calendrier.
 
-Apportez votre portable chargé et son chargeur. Prévoyez l’accès à votre courriel de l’UQAR et gardez une preuve d’inscription à portée de main pour la demande GitHub Education. Nous vérifierons ensemble les installations en classe.
+Apportez votre portable chargé et son chargeur. Prévoyez l’accès à votre courriel de l’UQAR et gardez une preuve d’inscription à portée de main pour la demande GitHub Education. Nous vérifierons ensemble les installations en classe et ferons un essai de Wooclap sans note. Le premier [quiz noté](calendrier.qmd#quiz) aura lieu le 19 janvier et portera sur le cours du 12 janvier.
 
 ## Au laboratoire
 
