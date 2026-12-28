@@ -4,7 +4,7 @@
     "href": "calendrier.html",
     "title": "Calendrier",
     "section": "",
-    "text": "Les dates de l’hiver 2027 sont provisoires. Les séances ont lieu le mardi à 13 h 15. Les chapitres renvoient au manuel d’Andy Field, Discovering Statistics Using R and RStudio.",
+    "text": "Les séances ont lieu le mardi de 13 h 15 à 16 h 05, du 12 janvier au 27 avril 2027, au local J410 à Rimouski. Les chapitres renvoient au manuel d’Andy Field, Discovering Statistics Using R and RStudio.",
     "crumbs": [
       "Accueil",
       "Calendrier"
@@ -15,7 +15,18 @@
     "href": "calendrier.html#quiz",
     "title": "Calendrier",
     "section": "Quiz : quelle matière préparer?",
-    "text": "Quiz : quelle matière préparer?\nUn quiz d’essai sans note est prévu le 19 janvier. Chaque quiz noté porte sur la séance précédente. Il n’y a pas de quiz le 9 mars, au retour de la semaine de lecture.\n\n\n\nQuiz\nPassation\nMatière évaluée au quiz\n\n\n\n\nQuiz 1\n26 janvier\nCours 2 — GitHub et révision par les pairs\n\n\nQuiz 2\n2 février\nCours 3 — Codage et confidentialité\n\n\nQuiz 3\n9 février\nCours 4 — Corrélations et incertitude\n\n\nQuiz 4\n16 février\nCours 5 — Régression simple\n\n\nQuiz 5\n23 février\nCours 6 — Régression multiple\n\n\nQuiz 6\n16 mars\nCours 8 — Contrastes et comparaisons\n\n\nQuiz 7\n23 mars\nCours 9 — ANOVA factorielle\n\n\nQuiz 8\n30 mars\nCours 10 — Mesures répétées\n\n\nQuiz 9\n6 avril\nCours 11 — Devis mixtes\n\n\nQuiz 10\n13 avril\nCours 12 — Variables nichées\n\n\n\nSelon la pondération proposée, les dix quiz comptent pour 20 % de la note finale (2 % chacun). Chaque quiz dure 15 minutes et comprend deux questions à choix multiples et une courte justification.\nLes quiz se font individuellement sur papier. Le manuel imprimé ou les extraits fournis sont permis. L’utilisation de l’IA est interdite.",
+    "text": "Quiz : quelle matière préparer?\nLe 12 janvier, un essai Wooclap sans note vous permettra de tester la connexion et le format des questions. Les 12 quiz notés auront lieu en début de séance du 19 janvier au 13 avril. Chacun portera sur le cours précédent, y compris le 9 mars au retour de la semaine de lecture.\n\n\n\nQuiz\nPassation\nMatière évaluée au quiz\n\n\n\n\nQuiz 1\n19 janvier\nCours 1 — Reproductibilité et Quarto\n\n\nQuiz 2\n26 janvier\nCours 2 — GitHub et révision par les pairs\n\n\nQuiz 3\n2 février\nCours 3 — Codage et confidentialité\n\n\nQuiz 4\n9 février\nCours 4 — Corrélations et incertitude\n\n\nQuiz 5\n16 février\nCours 5 — Régression simple\n\n\nQuiz 6\n23 février\nCours 6 — Régression multiple\n\n\nQuiz 7\n9 mars\nCours 7 — ANOVA à un facteur\n\n\nQuiz 8\n16 mars\nCours 8 — Contrastes et comparaisons\n\n\nQuiz 9\n23 mars\nCours 9 — ANOVA factorielle\n\n\nQuiz 10\n30 mars\nCours 10 — Mesures répétées\n\n\nQuiz 11\n6 avril\nCours 11 — Devis mixtes\n\n\nQuiz 12\n13 avril\nCours 12 — Variables nichées\n\n\n\nCalcul de la note. Les 10 meilleurs résultats sur 12 comptent pour 20 % de la note finale (2 % chacun). Chaque quiz dure 15 minutes et comprend deux questions à choix multiples et une courte justification.\nPendant les quiz, répondez individuellement sur Wooclap. L’IA, le manuel, les extraits, les notes et les échanges sont interdits. Utilisez votre appareil uniquement pour répondre aux questions.\nLe 20 avril est réservé au laboratoire et à la préparation de l’étude de cas, sans quiz noté.",
+    "crumbs": [
+      "Accueil",
+      "Calendrier"
+    ]
+  },
+  {
+    "objectID": "calendrier.html#cas-final",
+    "href": "calendrier.html#cas-final",
+    "title": "Calendrier",
+    "section": "Étude de cas finale",
+    "text": "Étude de cas finale\nLe 27 avril, vous répondrez individuellement sur papier pendant 90 minutes. Le manuel imprimé de Field ou les extraits fournis sont permis uniquement pour cette épreuve. L’IA et les appareils électroniques sont interdits, sous réserve des accommodements approuvés.",
     "crumbs": [
       "Accueil",
       "Calendrier"
@@ -48,7 +59,7 @@
     "href": "index.html#consignes-générales",
     "title": "PSY2423 — Techniques avancées d’analyses quantitatives de données",
     "section": "Consignes générales",
-    "text": "Consignes générales\nLe calendrier présente les lectures et la matière à préparer pour les quiz. Le menu « Séances » mène à la ligne de chaque cours dans le calendrier.\nApportez votre portable chargé et son chargeur. Prévoyez l’accès à votre courriel de l’UQAR et gardez une preuve d’inscription à portée de main pour la demande GitHub Education. Nous vérifierons ensemble les installations en classe.",
+    "text": "Consignes générales\nLe calendrier présente les lectures et la matière à préparer pour les quiz. Le menu « Séances » mène à la ligne de chaque cours dans le calendrier.\nApportez votre portable chargé et son chargeur. Prévoyez l’accès à votre courriel de l’UQAR et gardez une preuve d’inscription à portée de main pour la demande GitHub Education. Nous vérifierons ensemble les installations en classe et ferons un essai de Wooclap sans note. Le premier quiz noté aura lieu le 19 janvier et portera sur le cours du 12 janvier.",
     "crumbs": [
       "Accueil",
       "PSY2423 — Techniques avancées d’analyses quantitatives de données"
