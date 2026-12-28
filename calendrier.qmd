@@ -1,45 +1,45 @@
 ---
 title: "Calendrier"
-subtitle: "Hiver 2027 · Campus de Rimouski"
 ---
 
-Calendrier provisoire des 15 séances. Les dates de remise et les modalités d’évaluation seront précisées dans le plan de cours.
+Les dates de l’hiver 2027 sont provisoires. Les séances ont lieu le mardi à 13 h 15. Les chapitres renvoient au manuel d’Andy Field, *Discovering Statistics Using R and RStudio*.
 
-## Du fichier au rapport
+| Date | Cours ou examen | Lecture associée au thème du cours | État |
+|---|---|---|---|
+| [12 janvier]{#cours-1} | Reproductibilité et Quarto | Fiche de départ et chapitre 4 en classe | En préparation |
+| [19 janvier]{#cours-2} | GitHub et révision par les pairs | Chapitre 4 et fiche Git | En préparation |
+| [26 janvier]{#cours-3} | Codage et confidentialité | Fiche de codage et chapitre 6 | En préparation |
+| [2 février]{#cours-4} | Corrélations et incertitude | Chapitres 2 et 7 (extraits) | En préparation |
+| [9 février]{#cours-5} | Régression simple | Chapitre 8 (début) | En préparation |
+| [16 février]{#cours-6} | Régression multiple | Chapitre 8 (suite) | En préparation |
+| [23 février]{#cours-7} | ANOVA à un facteur | Chapitres 9 et 11 | En préparation |
+| 2 mars | Semaine de lecture | — | Pas de cours |
+| [9 mars]{#cours-8} | Contrastes et comparaisons | Chapitre 11 (contrastes) | En préparation |
+| [16 mars]{#cours-9} | ANOVA factorielle | Chapitre 13 | En préparation |
+| [23 mars]{#cours-10} | Mesures répétées | Chapitre 15 | En préparation |
+| [30 mars]{#cours-11} | Devis mixtes | Chapitre 16 | En préparation |
+| [6 avril]{#cours-12} | Variables nichées | Chapitre 14 (niveaux) | En préparation |
+| [13 avril]{#cours-13} | Analyse de variance multivariée | Fiche MANOVA | En préparation |
+| [20 avril]{#cours-14} | Analyse factorielle exploratoire | Chapitre 17 | En préparation |
+| [27 avril]{#cours-15} | Étude de cas | Guide et cas blanc | Évaluation |
 
-| Séance | Date | Laboratoire |
-|:--|:--|:--|
-| 1 | 12 janvier | Reproduire un résultat avec RStudio et Quarto |
-| 2 | 19 janvier | Réviser une conclusion sur GitHub et reconstruire le site |
-| 3 | 26 janvier | Coder des réponses et pseudonymiser une banque fictive |
+## Quiz : quelle matière préparer? {#quiz}
 
-## Associations et comparaisons
+Un quiz d’essai sans note est prévu le 19 janvier. Chaque quiz noté porte sur la séance précédente. Il n’y a pas de quiz le 9 mars, au retour de la semaine de lecture.
 
-| Séance | Date | Laboratoire |
-|:--|:--|:--|
-| 4 | 2 février | Choisir une corrélation et interpréter son intervalle |
-| 5 | 9 février | Faire une prédiction par régression simple |
-| 6 | 16 février | Comparer deux pentes avant et après ajustement |
-| 7 | 23 février | Comparer trois moyennes par ANOVA |
+| Quiz | Passation | Matière évaluée au quiz |
+|---|---|---|
+| Quiz 1 | 26 janvier | **Cours 2 — GitHub et révision par les pairs** |
+| Quiz 2 | 2 février | **Cours 3 — Codage et confidentialité** |
+| Quiz 3 | 9 février | **Cours 4 — Corrélations et incertitude** |
+| Quiz 4 | 16 février | **Cours 5 — Régression simple** |
+| Quiz 5 | 23 février | **Cours 6 — Régression multiple** |
+| Quiz 6 | 16 mars | **Cours 8 — Contrastes et comparaisons** |
+| Quiz 7 | 23 mars | **Cours 9 — ANOVA factorielle** |
+| Quiz 8 | 30 mars | **Cours 10 — Mesures répétées** |
+| Quiz 9 | 6 avril | **Cours 11 — Devis mixtes** |
+| Quiz 10 | 13 avril | **Cours 12 — Variables nichées** |
 
-::: {.lecture}
-**Semaine de lecture du 1ᵉʳ au 5 mars** · Aucun cours le 2 mars.
-:::
+Selon la pondération proposée, les dix quiz comptent pour 20 % de la note finale (2 % chacun). Chaque quiz dure 15 minutes et comprend deux questions à choix multiples et une courte justification.
 
-## Interactions et mesures répétées
-
-| Séance | Date | Laboratoire |
-|:--|:--|:--|
-| 8 | 9 mars | Choisir un contraste et interpréter une comparaison |
-| 9 | 16 mars | Expliquer une interaction dans une ANOVA factorielle |
-| 10 | 23 mars | Suivre les mêmes personnes dans le temps |
-| 11 | 30 mars | Comparer les changements de deux groupes |
-
-## Interprétation et synthèse
-
-| Séance | Date | Laboratoire |
-|:--|:--|:--|
-| 12 | 6 avril | Reconnaitre les variables nichées et la dépendance des observations |
-| 13 | 13 avril | Comparer plusieurs résultats à la fois avec la MANOVA |
-| 14 | 20 avril | Interpréter les dimensions d’un questionnaire par analyse factorielle |
-| 15 | 27 avril | Justifier ses choix dans une étude de cas |
+Les quiz se font individuellement sur papier. Le manuel imprimé ou les extraits fournis sont permis. L’utilisation de l’IA est interdite.

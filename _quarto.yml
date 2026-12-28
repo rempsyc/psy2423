@@ -8,10 +8,11 @@ project:
 
 lang: fr-CA
 website:
-  title: "PSY2423"
+  title: "PSY2423 — Techniques avancées d’analyses quantitatives de données"
   site-url: https://rempsyc.github.io/psy2423/
   repo-url: https://github.com/rempsyc/psy2423
   favicon: assets/favicon.svg
+  repo-actions: [source]
   navbar:
     background: "#123b5d"
     left:
@@ -19,19 +20,54 @@ website:
         href: index.qmd
       - text: Calendrier
         href: calendrier.qmd
-      # - text: Plan de cours
-      #   href: plan-de-cours.qmd
-    right:
-      - icon: github
-        aria-label: Sources sur GitHub
-        href: https://github.com/rempsyc/psy2423
+      - text: Plan de cours
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - index.qmd
+      - calendrier.qmd
+      - text: Plan de cours
+      - section: "Séances"
+        contents:
+          - text: "1 · Reproductibilité"
+            href: calendrier.qmd#cours-1
+          - text: "2 · GitHub et révision"
+            href: calendrier.qmd#cours-2
+          - text: "3 · Confidentialité"
+            href: calendrier.qmd#cours-3
+          - text: "4 · Corrélations"
+            href: calendrier.qmd#cours-4
+          - text: "5 · Régression simple"
+            href: calendrier.qmd#cours-5
+          - text: "6 · Régression multiple"
+            href: calendrier.qmd#cours-6
+          - text: "7 · ANOVA à un facteur"
+            href: calendrier.qmd#cours-7
+          - text: "8 · Contrastes"
+            href: calendrier.qmd#cours-8
+          - text: "9 · ANOVA factorielle"
+            href: calendrier.qmd#cours-9
+          - text: "10 · Mesures répétées"
+            href: calendrier.qmd#cours-10
+          - text: "11 · Devis mixtes"
+            href: calendrier.qmd#cours-11
+          - text: "12 · Variables nichées"
+            href: calendrier.qmd#cours-12
+          - text: "13 · MANOVA"
+            href: calendrier.qmd#cours-13
+          - text: "14 · Analyse factorielle"
+            href: calendrier.qmd#cours-14
+          - text: "15 · Étude de cas"
+            href: calendrier.qmd#cours-15
+      - text: Quiz
+        href: calendrier.qmd#quiz
   page-footer:
     left: "PSY2423 · UQAR · Hiver 2027"
-    right: "[Code source du site](https://github.com/rempsyc/psy2423)"
+    right: "Matériel évolutif — vérifiez la date de mise à jour."
 
 format:
   html:
     theme: cosmo
     css: styles.css
-    toc: false
-    anchor-sections: false
+    toc: true
