@@ -1,25 +1,45 @@
-:root { --psy-blue:#123b5d; --psy-gold:#d8a529; --psy-ink:#17212b; }
-body { color:var(--psy-ink); }
-h1,h2,h3 { color:var(--psy-blue); text-wrap:balance; }
-h1 { font-weight:700; line-height:1.13; }
-h2 { font-size:1.38rem; }
-a { text-underline-offset:.16em; }
-.session,.attente,.subtitle { color:#46637b; }
-.session { font-weight:600; margin:1rem 0 .5rem; }
-.session + section > h1 { margin-top:.5rem; }
-.prochaine,.lecture { background:#f1f6fa; border-left:5px solid var(--psy-gold); padding:1.1rem 1.35rem; margin:1.6rem 0; }
-.prochaine h2 { margin:0 0 .6rem; border:0; padding:0; }
-.prochaine p:last-child,.lecture p { margin-bottom:0; }
-.btn-primary { background:var(--psy-blue); border-color:var(--psy-blue); }
-.btn-primary:hover { background:#0c2b45; }
-.attente { border-top:1px solid #ccd7df; padding-top:1rem; margin-top:2rem; }
-main table.table { table-layout:fixed; width:100%; }
-main table.table :is(td,th):first-child { width:5rem; color:var(--psy-blue); font-weight:600; }
-main table.table :is(td,th):nth-child(2) { width:7.3rem; }
-main table.table th { background:#edf3f8; color:var(--psy-blue); }
-@media(max-width:540px){
- main table.table { font-size:.88rem; }
- main table.table :is(td,th):first-child { width:4rem; }
- main table.table :is(td,th):nth-child(2) { width:5rem; }
- main table.table :is(td,th) { padding:.42rem .2rem; }
+:root {
+  --psy-blue: #123b5d;
+  --psy-gold: #d8a529;
+  --psy-ink: #17212b;
+}
+
+body {
+  color: var(--psy-ink);
+}
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(18, 59, 93, 0.12);
+}
+
+h1, h2, h3 {
+  color: var(--psy-blue);
+}
+
+.btn-primary {
+  background-color: var(--psy-blue);
+  border-color: var(--psy-blue);
+}
+
+.btn-primary:hover {
+  background-color: #0c2b45;
+  border-color: #0c2b45;
+}
+
+a {
+  text-underline-offset: 0.15em;
+}
+
+
+/* Le titre complet reste lisible sur les petits écrans. */
+.navbar-brand-container { min-width: 0; flex-shrink: 1; }
+.navbar .navbar-brand { white-space: normal; line-height: 1.25; }
+.navbar .navbar-title { white-space: normal; }
+.navbar .navbar-nav { flex-shrink: 0; }
+main [id^="cours-"] { scroll-margin-top: 9rem; }
+main tr:has([id^="cours-"]:target) > td { background-color: #fff5d9; }
+@media (max-width: 991px) {
+  .navbar-brand-container { max-width: calc(100% - 7rem); }
+  .navbar .navbar-brand { font-size: 1rem; }
+  main table { font-size: .88rem; overflow-wrap: anywhere; }
 }

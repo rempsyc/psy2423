@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Calendrier – PSY2423</title>
+<title>Calendrier – PSY2423 — Techniques avancées d’analyses quantitatives de données</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -42,11 +42,12 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-2c483ec0d5dbddc04b90644ae11a2ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-42cb28cb3d102b7bd8662bceea534c70.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -87,7 +88,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">PSY2423</span>
+    <span class="navbar-title">PSY2423 — Techniques avancées d’analyses quantitatives de données</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Basculer la navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -96,19 +97,17 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Accueil</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./calendrier.html" aria-current="page"> 
+    <a class="nav-link" href="./calendrier.html"> 
 <span class="menu-text">Calendrier</span></a>
   </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/rempsyc/psy2423"> <i class="bi bi-github" role="img" aria-label="Sources sur GitHub">
-</i> 
-<span class="menu-text"></span></a>
+  <li class="nav-item">
+    <span class="nav-link">
+<span class="menu-text">Plan de cours</span>
+    </span>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -117,19 +116,170 @@ ul.task-list li input[type="checkbox"] {
             <div id="quarto-search" class="" title="Recherche"></div>
       </div> <!-- /container-fluid -->
     </nav>
+  <nav class="quarto-secondary-nav" aria-label="Barre d'outils">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Fil d'Ariane"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./calendrier.html">Calendrier</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
 </header>
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Recherche"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">PSY2423 — Techniques avancées d’analyses quantitatives de données</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Calendrier</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+ <span class="menu-text">Plan de cours</span>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Séances</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-1" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">1 · Reproductibilité</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-2" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">2 · GitHub et révision</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-3" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">3 · Confidentialité</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-4" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">4 · Corrélations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-5" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">5 · Régression simple</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-6" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">6 · Régression multiple</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-7" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">7 · ANOVA à un facteur</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-8" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">8 · Contrastes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-9" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">9 · ANOVA factorielle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-10" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">10 · Mesures répétées</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-11" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 · Devis mixtes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-12" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">12 · Variables nichées</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-13" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">13 · MANOVA</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-14" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">14 · Analyse factorielle</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#cours-15" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15 · Étude de cas</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./calendrier.html#quiz" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quiz</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Sur cette page</h2>
+   
+  <ul>
+  <li><a href="#quiz" id="toc-quiz" class="nav-link active" data-scroll-target="#quiz">Quiz : quelle matière préparer?</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/rempsyc/psy2423/blob/main/calendrier.qmd" class="toc-action"><i class="bi bi-github"></i>Voir la source</a></li></ul></div></nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Calendrier</h1>
-<p class="subtitle lead">Hiver 2027 · Campus de Rimouski</p>
 </div>
 
 
@@ -146,155 +296,187 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Calendrier provisoire des 15 séances. Les dates de remise et les modalités d’évaluation seront précisées dans le plan de cours.</p>
-<section id="du-fichier-au-rapport" class="level2">
-<h2 data-anchor-id="du-fichier-au-rapport">Du fichier au rapport</h2>
+<p>Les dates de l’hiver 2027 sont provisoires. Les séances ont lieu le mardi à 13 h 15. Les chapitres renvoient au manuel d’Andy Field, <em>Discovering Statistics Using R and RStudio</em>.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Séance</th>
-<th style="text-align: left;">Date</th>
-<th style="text-align: left;">Laboratoire</th>
+<th>Date</th>
+<th>Cours ou examen</th>
+<th>Lecture associée au thème du cours</th>
+<th>État</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">12 janvier</td>
-<td style="text-align: left;">Reproduire un résultat avec RStudio et Quarto</td>
+<td><span id="cours-1">12 janvier</span></td>
+<td>Reproductibilité et Quarto</td>
+<td>Fiche de départ et chapitre 4 en classe</td>
+<td>En préparation</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">19 janvier</td>
-<td style="text-align: left;">Réviser une conclusion sur GitHub et reconstruire le site</td>
+<td><span id="cours-2">19 janvier</span></td>
+<td>GitHub et révision par les pairs</td>
+<td>Chapitre 4 et fiche Git</td>
+<td>En préparation</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">26 janvier</td>
-<td style="text-align: left;">Coder des réponses et pseudonymiser une banque fictive</td>
+<td><span id="cours-3">26 janvier</span></td>
+<td>Codage et confidentialité</td>
+<td>Fiche de codage et chapitre 6</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td><span id="cours-4">2 février</span></td>
+<td>Corrélations et incertitude</td>
+<td>Chapitres 2 et 7 (extraits)</td>
+<td>En préparation</td>
+</tr>
+<tr class="odd">
+<td><span id="cours-5">9 février</span></td>
+<td>Régression simple</td>
+<td>Chapitre 8 (début)</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td><span id="cours-6">16 février</span></td>
+<td>Régression multiple</td>
+<td>Chapitre 8 (suite)</td>
+<td>En préparation</td>
+</tr>
+<tr class="odd">
+<td><span id="cours-7">23 février</span></td>
+<td>ANOVA à un facteur</td>
+<td>Chapitres 9 et 11</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td>2 mars</td>
+<td>Semaine de lecture</td>
+<td>—</td>
+<td>Pas de cours</td>
+</tr>
+<tr class="odd">
+<td><span id="cours-8">9 mars</span></td>
+<td>Contrastes et comparaisons</td>
+<td>Chapitre 11 (contrastes)</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td><span id="cours-9">16 mars</span></td>
+<td>ANOVA factorielle</td>
+<td>Chapitre 13</td>
+<td>En préparation</td>
+</tr>
+<tr class="odd">
+<td><span id="cours-10">23 mars</span></td>
+<td>Mesures répétées</td>
+<td>Chapitre 15</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td><span id="cours-11">30 mars</span></td>
+<td>Devis mixtes</td>
+<td>Chapitre 16</td>
+<td>En préparation</td>
+</tr>
+<tr class="odd">
+<td><span id="cours-12">6 avril</span></td>
+<td>Variables nichées</td>
+<td>Chapitre 14 (niveaux)</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td><span id="cours-13">13 avril</span></td>
+<td>Analyse de variance multivariée</td>
+<td>Fiche MANOVA</td>
+<td>En préparation</td>
+</tr>
+<tr class="odd">
+<td><span id="cours-14">20 avril</span></td>
+<td>Analyse factorielle exploratoire</td>
+<td>Chapitre 17</td>
+<td>En préparation</td>
+</tr>
+<tr class="even">
+<td><span id="cours-15">27 avril</span></td>
+<td>Étude de cas</td>
+<td>Guide et cas blanc</td>
+<td>Évaluation</td>
 </tr>
 </tbody>
 </table>
-</section>
-<section id="associations-et-comparaisons" class="level2">
-<h2 data-anchor-id="associations-et-comparaisons">Associations et comparaisons</h2>
+<section id="quiz" class="level2">
+<h2 class="anchored" data-anchor-id="quiz">Quiz : quelle matière préparer?</h2>
+<p>Un quiz d’essai sans note est prévu le 19 janvier. Chaque quiz noté porte sur la séance précédente. Il n’y a pas de quiz le 9 mars, au retour de la semaine de lecture.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Séance</th>
-<th style="text-align: left;">Date</th>
-<th style="text-align: left;">Laboratoire</th>
+<th>Quiz</th>
+<th>Passation</th>
+<th>Matière évaluée au quiz</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">4</td>
-<td style="text-align: left;">2 février</td>
-<td style="text-align: left;">Choisir une corrélation et interpréter son intervalle</td>
+<td>Quiz 1</td>
+<td>26 janvier</td>
+<td><strong>Cours 2 — GitHub et révision par les pairs</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">5</td>
-<td style="text-align: left;">9 février</td>
-<td style="text-align: left;">Faire une prédiction par régression simple</td>
+<td>Quiz 2</td>
+<td>2 février</td>
+<td><strong>Cours 3 — Codage et confidentialité</strong></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">16 février</td>
-<td style="text-align: left;">Comparer deux pentes avant et après ajustement</td>
+<td>Quiz 3</td>
+<td>9 février</td>
+<td><strong>Cours 4 — Corrélations et incertitude</strong></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">7</td>
-<td style="text-align: left;">23 février</td>
-<td style="text-align: left;">Comparer trois moyennes par ANOVA</td>
+<td>Quiz 4</td>
+<td>16 février</td>
+<td><strong>Cours 5 — Régression simple</strong></td>
+</tr>
+<tr class="odd">
+<td>Quiz 5</td>
+<td>23 février</td>
+<td><strong>Cours 6 — Régression multiple</strong></td>
+</tr>
+<tr class="even">
+<td>Quiz 6</td>
+<td>16 mars</td>
+<td><strong>Cours 8 — Contrastes et comparaisons</strong></td>
+</tr>
+<tr class="odd">
+<td>Quiz 7</td>
+<td>23 mars</td>
+<td><strong>Cours 9 — ANOVA factorielle</strong></td>
+</tr>
+<tr class="even">
+<td>Quiz 8</td>
+<td>30 mars</td>
+<td><strong>Cours 10 — Mesures répétées</strong></td>
+</tr>
+<tr class="odd">
+<td>Quiz 9</td>
+<td>6 avril</td>
+<td><strong>Cours 11 — Devis mixtes</strong></td>
+</tr>
+<tr class="even">
+<td>Quiz 10</td>
+<td>13 avril</td>
+<td><strong>Cours 12 — Variables nichées</strong></td>
 </tr>
 </tbody>
 </table>
-<div class="lecture">
-<p><strong>Semaine de lecture du 1ᵉʳ au 5 mars</strong> · Aucun cours le 2 mars.</p>
-</div>
-</section>
-<section id="interactions-et-mesures-répétées" class="level2">
-<h2 data-anchor-id="interactions-et-mesures-répétées">Interactions et mesures répétées</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Séance</th>
-<th style="text-align: left;">Date</th>
-<th style="text-align: left;">Laboratoire</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">8</td>
-<td style="text-align: left;">9 mars</td>
-<td style="text-align: left;">Choisir un contraste et interpréter une comparaison</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">9</td>
-<td style="text-align: left;">16 mars</td>
-<td style="text-align: left;">Expliquer une interaction dans une ANOVA factorielle</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">10</td>
-<td style="text-align: left;">23 mars</td>
-<td style="text-align: left;">Suivre les mêmes personnes dans le temps</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">11</td>
-<td style="text-align: left;">30 mars</td>
-<td style="text-align: left;">Comparer les changements de deux groupes</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="interprétation-et-synthèse" class="level2">
-<h2 data-anchor-id="interprétation-et-synthèse">Interprétation et synthèse</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Séance</th>
-<th style="text-align: left;">Date</th>
-<th style="text-align: left;">Laboratoire</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">12</td>
-<td style="text-align: left;">6 avril</td>
-<td style="text-align: left;">Reconnaitre les variables nichées et la dépendance des observations</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">13</td>
-<td style="text-align: left;">13 avril</td>
-<td style="text-align: left;">Comparer plusieurs résultats à la fois avec la MANOVA</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">14</td>
-<td style="text-align: left;">20 avril</td>
-<td style="text-align: left;">Interpréter les dimensions d’un questionnaire par analyse factorielle</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">15</td>
-<td style="text-align: left;">27 avril</td>
-<td style="text-align: left;">Justifier ses choix dans une étude de cas</td>
-</tr>
-</tbody>
-</table>
+<p>Selon la pondération proposée, les dix quiz comptent pour 20 % de la note finale (2 % chacun). Chaque quiz dure 15 minutes et comprend deux questions à choix multiples et une courte justification.</p>
+<p>Les quiz se font individuellement sur papier. Le manuel imprimé ou les extraits fournis sont permis. L’utilisation de l’IA est interdite.</p>
 
 
 </section>
@@ -302,6 +484,13 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -777,9 +966,9 @@ ul.task-list li input[type="checkbox"] {
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    </div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/rempsyc/psy2423/blob/main/calendrier.qmd" class="toc-action"><i class="bi bi-github"></i>Voir la source</a></li></ul></div></div>
     <div class="nav-footer-right">
-<p><a href="https://github.com/rempsyc/psy2423">Code source du site</a></p>
+<p>Matériel évolutif — vérifiez la date de mise à jour.</p>
 </div>
   </div>
 </footer>
