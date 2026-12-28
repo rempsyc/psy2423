@@ -1,0 +1,6 @@
+---
+title: "Plan de cours"
+draft: true
+---
+
+<!-- Après approbation, insérer ici le lien vers le PDF destiné à la diffusion. -->

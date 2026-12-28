@@ -1,0 +1,45 @@
+---
+title: "Calendrier"
+subtitle: "Hiver 2027 · Campus de Rimouski"
+---
+
+Calendrier provisoire des 15 séances. Les dates de remise et les modalités d’évaluation seront précisées dans le plan de cours.
+
+## Du fichier au rapport
+
+| Séance | Date | Laboratoire |
+|:--|:--|:--|
+| 1 | 12 janvier | Reproduire un résultat avec RStudio et Quarto |
+| 2 | 19 janvier | Réviser une conclusion sur GitHub et reconstruire le site |
+| 3 | 26 janvier | Coder des réponses et pseudonymiser une banque fictive |
+
+## Associations et comparaisons
+
+| Séance | Date | Laboratoire |
+|:--|:--|:--|
+| 4 | 2 février | Choisir une corrélation et interpréter son intervalle |
+| 5 | 9 février | Faire une prédiction par régression simple |
+| 6 | 16 février | Comparer deux pentes avant et après ajustement |
+| 7 | 23 février | Comparer trois moyennes par ANOVA |
+
+::: {.lecture}
+**Semaine de lecture du 1ᵉʳ au 5 mars** · Aucun cours le 2 mars.
+:::
+
+## Interactions et mesures répétées
+
+| Séance | Date | Laboratoire |
+|:--|:--|:--|
+| 8 | 9 mars | Choisir un contraste et interpréter une comparaison |
+| 9 | 16 mars | Expliquer une interaction dans une ANOVA factorielle |
+| 10 | 23 mars | Suivre les mêmes personnes dans le temps |
+| 11 | 30 mars | Comparer les changements de deux groupes |
+
+## Interprétation et synthèse
+
+| Séance | Date | Laboratoire |
+|:--|:--|:--|
+| 12 | 6 avril | Reconnaitre les variables nichées et la dépendance des observations |
+| 13 | 13 avril | Comparer plusieurs résultats à la fois avec la MANOVA |
+| 14 | 20 avril | Interpréter les dimensions d’un questionnaire par analyse factorielle |
+| 15 | 27 avril | Justifier ses choix dans une étude de cas |
